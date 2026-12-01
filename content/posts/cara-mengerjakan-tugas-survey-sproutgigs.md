@@ -8,7 +8,7 @@ tags = ["SproutGigs", "Panduan SproutGigs", "Survey Online", "CPX Research", "Bi
 
 Tugas survey dari penyedia seperti **CPX Research** dan **BitLabs** di SproutGigs menawarkan bayaran jauh lebih besar dibandingkan tugas micro jobs biasa—bisa mencapai **$0.20 hingga $1.50** per survey. Namun, banyak pemula sering gagal di tengah jalan karena terkena *screenout* (tidak lolos kualifikasi).
 
-![Cara mengerjakan survey di SproutGigs](/images/arya.png)
+<div style="text-align:center;"><img src="/images/arya.png" alt="Cara mengerjakan survey di SproutGigs" style="width:180px; border-radius:12px;"></div>
 
 ## Mengapa Sering Gagal Kualifikasi Survey?
 Penyedia survey mencari responden dengan profil demografi spesifik sesuai kebutuhan klien riset pasar. Jika jawabanmu tidak konsisten atau dianggap terburu-buru, sistem otomatis mengeluarkanmu dari survey.
