@@ -2,7 +2,9 @@
 title = "Cara Mengerjakan Tugas Survey (CPX Research & BitLabs) di HP agar Lolos Kualifikasi"
 date = "2026-12-01T20:05:00+08:00"
 draft = false
-description = "Tips dan strategi jitu mengerjakan tugas survey CPX Research dan BitLabs di SproutGigs lewat HP agar tidak terkena screenout dan cepat cair."
+description = "Tips dan strategi jitu mengerjakan tugas survey CPX Research dan BitLabs di SproutGigs lewat HP agar tidak terkena screenout dan cepat cair.
+
+![Cara mengerjakan survey di SproutGigs](/images/arya.png)"
 tags = ["SproutGigs", "Panduan SproutGigs", "Survey Online", "CPX Research", "BitLabs"]
 +++
 
