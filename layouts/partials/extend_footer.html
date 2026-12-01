@@ -1,0 +1,18 @@
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  if (window.location.pathname.startsWith("/posts/")) {
+    var content = document.querySelector(".post-content");
+    if (content && !content.querySelector('img[src="/images/arya.png"]')) {
+      var img = document.createElement("img");
+      img.src = "/images/arya.png";
+      img.alt = "Panduan SproutGigs Indonesia";
+      var firstP = content.querySelector("p");
+      if (firstP && firstP.nextSibling) {
+        content.insertBefore(img, firstP.nextSibling);
+      } else {
+        content.prepend(img);
+      }
+    }
+  }
+});
+</script>
