@@ -2,19 +2,18 @@
 title = "Cara Mengerjakan Tugas Survey (CPX Research & BitLabs) di HP agar Lolos Kualifikasi"
 date = "2026-12-01T20:05:00+08:00"
 draft = false
-description = "Tips dan strategi jitu mengerjakan tugas survey CPX Research dan BitLabs di SproutGigs lewat HP agar tidak terkena screenout dan cepat cair.
-
-![Cara mengerjakan survey di SproutGigs](/images/arya.png)"
+description = "Tips dan strategi jitu mengerjakan tugas survey CPX Research dan BitLabs di SproutGigs lewat HP agar tidak terkena screenout dan cepat cair."
 tags = ["SproutGigs", "Panduan SproutGigs", "Survey Online", "CPX Research", "BitLabs"]
 +++
 
 Tugas survey dari penyedia seperti **CPX Research** dan **BitLabs** di SproutGigs menawarkan bayaran jauh lebih besar dibandingkan tugas micro jobs biasa—bisa mencapai **$0.20 hingga $1.50** per survey. Namun, banyak pemula sering gagal di tengah jalan karena terkena *screenout* (tidak lolos kualifikasi).
 
+![Cara mengerjakan survey di SproutGigs](/images/arya.png)
+
 ## Mengapa Sering Gagal Kualifikasi Survey?
 Penyedia survey mencari responden dengan profil demografi spesifik sesuai kebutuhan klien riset pasar. Jika jawabanmu tidak konsisten atau dianggap terburu-buru, sistem otomatis mengeluarkanmu dari survey.
 
 ## Trik Agar Lolos Kualifikasi di HP
-Terapkan strategi berikut sebelum dan saat mengisi survey:
 1. **Lengkapi Profil Demografi dengan Konsisten:** Pastikan data usia, kota tempat tinggal (pilih kota besar seperti Jakarta, Surabaya, atau Bandung), pekerjaan, dan pendapatan selalu sama di setiap survey.
 2. **Positifkan Status Konsumsi:** Saat ditanya apakah kamu pengambil keputusan belanja rumah tangga atau pengguna produk tertentu, jawab **Ya / Saya pengambil keputusan utama**.
 3. **Hindari Bekerja di Bidang Riset/Media:** Jangan memilih pekerjaan di bidang *Marketing, Periklanan, Media, atau Riset Pasar*, karena profil ini hampir selalu langsung didiskualifikasi.
